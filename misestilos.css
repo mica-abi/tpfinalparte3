@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+.fondodeimagen{
+    margin: 15px;
+    background-image: url(img/tortugas_ninja_fondo.jpg);
+    background-size: cover;
+        background-position: center;
+}
+button{
+margin: 5%;
+
+}
+ h5 , h6{
+padding: 5px;
+border-radius: 5px;
+font-family:"Bangers", system-ui;
+color:rgb(194, 55, 55) ;
+background-color: #FFD100;
+}
+
+body{
+    font-size: medium;
+    background-image:url(img/fondo.jpg);
+    margin-bottom:5px ;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+
+.bordescomic{
+    border-bottom: solid black 5px;
+ border-right: solid black 3px ;
+}
+footer{
+    margin-top: 10px ;
+}
